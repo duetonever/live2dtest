@@ -83,6 +83,7 @@ const enum PartRole {
   PROP_FLOAT = 49,
   FALLBACK_HEAD = 50,
   FALLBACK_BODY = 51,
+  WING = 52,
 }
 
 const PARAM_KEYS: readonly ParamId[] = PARAM_DEFINITIONS.map((d) => d.id);
@@ -525,9 +526,13 @@ function classifyPartRole(meta: Live2DPartMeta): {
     return { role: PartRole.AHOGE, sideSign, isExactId: id === 'ahoge' };
   }
 
-  // 6. 5-Segment + Glow Whale Tail
+  // 6. 5-Segment + Glow Whale Tail & Articulated Back Wings
   if (id.startsWith('whale_tail')) {
     return { role: PartRole.WHALE_TAIL, sideSign, isExactId: id === 'whale_tail' || id === 'whale_tail_base' };
+  }
+  if (id.startsWith('wing_L') || id.startsWith('wing_R')) {
+    sideSign = id.startsWith('wing_L') ? 1 : -1;
+    return { role: PartRole.WING, sideSign, isExactId: id === 'wing_L' || id === 'wing_R' };
   }
 
   // 7. Body, Arms, Skirts, Apron, Lace, Ribbons, Legs, Bodice, Collar
@@ -1042,7 +1047,9 @@ export class Live2DWebGLRenderer {
     this.browParts = entry.browParts;
     this.anchors = entry.anchors;
     this.hasVisibleAnimatedProp = entry.parts.some(
-      (p) => p.meta.visible && (p.role === PartRole.PROP_FLOAT || p.role === PartRole.PROP_HAND)
+      (p) =>
+        p.meta.visible &&
+        (p.role === PartRole.PROP_FLOAT || p.role === PartRole.PROP_HAND || p.role === PartRole.WING)
     );
     this.lastParamsValid = false;
     this.resetGlStateCache();
@@ -1363,7 +1370,10 @@ export class Live2DWebGLRenderer {
           p.needsDeform = true;
         }
       }
-      if (p.meta.visible && (p.role === PartRole.PROP_FLOAT || p.role === PartRole.PROP_HAND)) {
+      if (
+        p.meta.visible &&
+        (p.role === PartRole.PROP_FLOAT || p.role === PartRole.PROP_HAND || p.role === PartRole.WING)
+      ) {
         anyAnimProp = true;
       }
     }
@@ -2021,6 +2031,27 @@ export class Live2DWebGLRenderer {
             rotBase * Math.min(1, s * 1.35)
           );
           this.evalBodyPointInPlace(this.tmpX, this.tmpY, 0.92, true);
+          x = this.tmpX;
+          y = this.tmpY;
+          break;
+        }
+        case PartRole.WING: {
+          const sideSign = isLeftPart ? 1 : -1;
+          const wingSpan = Math.max(24, b.w);
+          const wingT = Math.max(0, Math.min(1, Math.abs(bx0 - rootX) / wingSpan));
+          const idleFlap = Math.sin(timeSec * 1.85) * 0.048 + Math.sin(timeSec * 3.7) * 0.012;
+          const flap =
+            (breath - 0.5) * 0.09 +
+            idleFlap +
+            p.ParamCatEarBounce * 0.14 +
+            (smileL + smileR) * 0.055 +
+            p.ParamSkirtSway * 0.045 * sideSign;
+          const rotAngle = -flap * sideSign * (0.42 + 0.58 * Math.pow(wingT, 1.35));
+          // 2.5D depth foreshortening when turning body
+          x = rootX + (x - rootX) * (1 - Math.max(0, -bx * sideSign) * 0.12 + flap * 0.06);
+          y = rootY + (y - rootY) * (1 + Math.abs(flap) * 0.04 * wingT);
+          this.rotate2DInPlace(x, y, rootX, rootY, rotAngle);
+          this.evalBodyPointInPlace(this.tmpX, this.tmpY, 0.88, true);
           x = this.tmpX;
           y = this.tmpY;
           break;

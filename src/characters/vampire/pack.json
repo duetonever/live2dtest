@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "vampire",
+  "order": -1,
+  "accent": "#BE123C",
+  "assetBase": "./characters/vampire",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["avatar.png", "parts/face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.16,
+      "offsetY": 8.5
+    },
+    "eyeGaze": {
+      "irisX": 5.5,
+      "irisUpY": 2.6,
+      "irisDownY": 2.8,
+      "pupilX": 7.2,
+      "pupilUpY": 3.4,
+      "pupilDownY": 3.6,
+      "highlightMainX": 4.5,
+      "highlightMainY": 2.2,
+      "highlightSubX": 3.2,
+      "highlightSubY": 1.8
+    }
+  },
+  "license": "All Rights Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "绯夜",
+      "studioTitle": "绯夜 Studio",
+      "tagline": "哥特吸血鬼 · 53 件精模",
+      "featureHint": "双蝙蝠翼呼吸振翅、独立尖耳与吸血鬼小尖牙",
+      "keywords": "绯夜 吸血鬼 哥特 洛丽塔 蝙蝠翼 尖牙 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "緋夜",
+      "studioTitle": "緋夜 Studio",
+      "tagline": "哥德吸血鬼 · 53 件精模",
+      "featureHint": "雙蝙蝠翼呼吸振翅、獨立尖耳與吸血鬼小尖牙",
+      "keywords": "緋夜 吸血鬼 哥德 洛麗塔 蝙蝠翼 尖牙 換角色 switch character"
+    },
+    "en": {
+      "name": "Vampire",
+      "studioTitle": "Vampire Studio",
+      "tagline": "Gothic Vampire · 53 Parts",
+      "featureHint": "Flapping bat wings, pointed ears & cute fangs",
+      "keywords": "gothic lolita bat wings fangs crimson eyes switch character"
+    },
+    "ja": {
+      "name": "緋夜",
+      "studioTitle": "緋夜 Studio",
+      "tagline": "ゴシック吸血鬼 · 53パーツ",
+      "featureHint": "コウモリ羽の羽ばたき・尖り耳・八重歯の連動",
+      "keywords": "緋夜 吸血鬼 ゴスロリ コウモリ羽 八重歯 キャラ切替"
+    },
+    "ko": {
+      "name": "비야",
+      "studioTitle": "비야 Studio",
+      "tagline": "고딕 뱀파이어 · 53파츠",
+      "featureHint": "박쥐 날개 날갯짓·뾰족귀·송곳니 연동",
+      "keywords": "비야 뱀파이어 고딕 로리타 박쥐 날개 송곳니 캐릭터 전환"
+    }
+  }
+}

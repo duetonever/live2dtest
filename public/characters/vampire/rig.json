@@ -1,0 +1,1225 @@
+{
+  "schema": 2,
+  "modelName": "Vampire 绯夜 · Commercial NB3 Live2D v2",
+  "version": "2.0.0-commercial-nb3-rgba",
+  "headPivot": [
+    430,
+    270
+  ],
+  "neckPivot": [
+    430,
+    298
+  ],
+  "eyeLCenter": [
+    463,
+    214.2
+  ],
+  "eyeRCenter": [
+    398.5,
+    219.2
+  ],
+  "mouthCenter": [
+    432,
+    249.5
+  ],
+  "bust": {
+    "left": [
+      462,
+      372
+    ],
+    "right": [
+      398,
+      372
+    ],
+    "radius": [
+      36,
+      38
+    ],
+    "amount": 0.35
+  },
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "parts": [
+    {
+      "id": "wing_R",
+      "name": "Right Bat Wing",
+      "nameZh": "右蝙蝠翼（呼吸振翅）",
+      "group": "accessory",
+      "zIndex": 0,
+      "pivot": [
+        345,
+        412
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "./characters/vampire/parts/wing_R.png",
+      "bounds": {
+        "x": 87,
+        "y": 320,
+        "w": 278,
+        "h": 164
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "wing_L",
+      "name": "Left Bat Wing",
+      "nameZh": "左蝙蝠翼（呼吸振翅）",
+      "group": "accessory",
+      "zIndex": 1,
+      "pivot": [
+        516,
+        412
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "./characters/vampire/parts/wing_L.png",
+      "bounds": {
+        "x": 499,
+        "y": 328,
+        "w": 272,
+        "h": 164
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "back_hair",
+      "name": "Silver Back Hair (3-Step)",
+      "nameZh": "银白波浪后发（三段摆锤）",
+      "group": "hair",
+      "zIndex": 2,
+      "pivot": [
+        430,
+        178
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/vampire/parts/back_hair.png",
+      "bounds": {
+        "x": 186,
+        "y": 76,
+        "w": 495,
+        "h": 588
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "skirt_back_tail",
+      "name": "Crimson Bat Coat-Tails",
+      "nameZh": "绯红蝠翼燕尾后摆",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        430,
+        440
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/vampire/parts/skirt_back_tail.png",
+      "bounds": {
+        "x": 173,
+        "y": 414,
+        "w": 516,
+        "h": 628
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Gothic Bell Sleeve",
+      "nameZh": "右哥特荷叶袖与手",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        350,
+        342
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/vampire/parts/arm_R.png",
+      "bounds": {
+        "x": 128,
+        "y": 294,
+        "w": 264,
+        "h": 402
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Gothic Bell Sleeve",
+      "nameZh": "左哥特荷叶袖与手",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        510,
+        342
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/vampire/parts/arm_L.png",
+      "bounds": {
+        "x": 474,
+        "y": 291,
+        "w": 249,
+        "h": 413
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Body, Extended Neck & Boots",
+      "nameZh": "延伸颈、躯干与哥特厚底靴",
+      "group": "body",
+      "zIndex": 6,
+      "pivot": [
+        430,
+        298
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/vampire/parts/body_inner.png",
+      "bounds": {
+        "x": 315,
+        "y": 226,
+        "w": 241,
+        "h": 915
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Dynamic Chin Shadow",
+      "nameZh": "动态下颌颈影",
+      "group": "body",
+      "zIndex": 7,
+      "pivot": [
+        430,
+        276
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/neck_shadow.png",
+      "bounds": {
+        "x": 409,
+        "y": 261,
+        "w": 46,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "skirt_pleated",
+      "name": "Tiered Gothic Lolita Skirt",
+      "nameZh": "黑红哥特洛丽塔蓬蓬裙",
+      "group": "body",
+      "zIndex": 8,
+      "pivot": [
+        430,
+        434
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/vampire/parts/skirt_pleated.png",
+      "bounds": {
+        "x": 166,
+        "y": 415,
+        "w": 526,
+        "h": 298
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "jacket_torso",
+      "name": "Laced Gothic Corset Bodice",
+      "nameZh": "哥特束腰上衣与红宝石胸针",
+      "group": "body",
+      "zIndex": 9,
+      "pivot": [
+        430,
+        360
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/vampire/parts/jacket_torso.png",
+      "bounds": {
+        "x": 306,
+        "y": 269,
+        "w": 260,
+        "h": 247
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "waist_ribbon",
+      "name": "Crimson Waist Bow & Ribbons",
+      "nameZh": "绯红腰间大蝴蝶结与飘带",
+      "group": "accessory",
+      "zIndex": 10,
+      "pivot": [
+        396,
+        435
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/vampire/parts/waist_ribbon.png",
+      "bounds": {
+        "x": 330,
+        "y": 413,
+        "w": 105,
+        "h": 212
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "strap_R",
+      "name": "Right Silver Cross Chain",
+      "nameZh": "右垂坠银十字架链",
+      "group": "accessory",
+      "zIndex": 11,
+      "pivot": [
+        306,
+        610
+      ],
+      "meshCols": 6,
+      "meshRows": 14,
+      "src": "./characters/vampire/parts/strap_R.png",
+      "bounds": {
+        "x": 282,
+        "y": 600,
+        "w": 44,
+        "h": 257
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "strap_L",
+      "name": "Left Silver Cross Chain",
+      "nameZh": "左垂坠银十字架链",
+      "group": "accessory",
+      "zIndex": 12,
+      "pivot": [
+        544,
+        608
+      ],
+      "meshCols": 6,
+      "meshRows": 14,
+      "src": "./characters/vampire/parts/strap_L.png",
+      "bounds": {
+        "x": 531,
+        "y": 602,
+        "w": 33,
+        "h": 301
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "bow_head_R",
+      "name": "Right Bonnet Bow & Cross",
+      "nameZh": "右蕾丝蝴蝶结与十字架吊坠",
+      "group": "accessory",
+      "zIndex": 13,
+      "pivot": [
+        345,
+        145
+      ],
+      "meshCols": 8,
+      "meshRows": 12,
+      "src": "./characters/vampire/parts/bow_head_R.png",
+      "bounds": {
+        "x": 268,
+        "y": 58,
+        "w": 105,
+        "h": 243
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "bow_head_L",
+      "name": "Left Bonnet Bow & Cross",
+      "nameZh": "左蕾丝蝴蝶结与十字架吊坠",
+      "group": "accessory",
+      "zIndex": 14,
+      "pivot": [
+        515,
+        145
+      ],
+      "meshCols": 8,
+      "meshRows": 12,
+      "src": "./characters/vampire/parts/bow_head_L.png",
+      "bounds": {
+        "x": 488,
+        "y": 50,
+        "w": 106,
+        "h": 252
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ear_R",
+      "name": "Right Pointed Vampire Ear",
+      "nameZh": "右尖耳（反视差景深）",
+      "group": "head",
+      "zIndex": 15,
+      "pivot": [
+        365,
+        224
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/ear_R.png",
+      "bounds": {
+        "x": 304,
+        "y": 206,
+        "w": 74,
+        "h": 35
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ear_L",
+      "name": "Left Pointed Vampire Ear",
+      "nameZh": "左尖耳（反视差景深）",
+      "group": "head",
+      "zIndex": 16,
+      "pivot": [
+        495,
+        224
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/ear_L.png",
+      "bounds": {
+        "x": 483,
+        "y": 205,
+        "w": 73,
+        "h": 35
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Earless Porcelain Face",
+      "nameZh": "无耳苍白脸部底模",
+      "group": "head",
+      "zIndex": 17,
+      "pivot": [
+        430,
+        270
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/vampire/parts/face_base.png",
+      "bounds": {
+        "x": 361,
+        "y": 107,
+        "w": 137,
+        "h": 167
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose (+2.5D Parallax)",
+      "nameZh": "鼻尖（高景深视差）",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        429,
+        226
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/vampire/parts/nose.png",
+      "bounds": {
+        "x": 421,
+        "y": 218,
+        "w": 16,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera (Mask)",
+      "nameZh": "右眼眼白（蒙版）",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        398.5,
+        219.2
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 379,
+        "y": 211,
+        "w": 37,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera (Mask)",
+      "nameZh": "左眼眼白（蒙版）",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        463,
+        214.2
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 445,
+        "y": 206,
+        "w": 37,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Ruby Iris",
+      "nameZh": "右眼绯红虹膜",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        398.5,
+        219.2
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/vampire/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 385,
+        "y": 209,
+        "w": 27,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Ruby Iris",
+      "nameZh": "左眼绯红虹膜",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        463,
+        214.2
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/vampire/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 450,
+        "y": 204,
+        "w": 26,
+        "h": 22
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_pupil",
+      "name": "Right Independent Pupil",
+      "nameZh": "右眼独立深瞳孔",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        398.5,
+        219.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_R_pupil.png",
+      "bounds": {
+        "x": 393,
+        "y": 214,
+        "w": 11,
+        "h": 11
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_pupil",
+      "name": "Left Independent Pupil",
+      "nameZh": "左眼独立深瞳孔",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        463,
+        214.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_L_pupil.png",
+      "bounds": {
+        "x": 458,
+        "y": 209,
+        "w": 10,
+        "h": 11
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_iris_glow",
+      "name": "Right Crimson Crescent Glow",
+      "nameZh": "右眼绯红下缘微光",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        398.5,
+        219.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_R_iris_glow.png",
+      "bounds": {
+        "x": 389,
+        "y": 219,
+        "w": 19,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_iris_glow",
+      "name": "Left Crimson Crescent Glow",
+      "nameZh": "左眼绯红下缘微光",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        463,
+        214.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_L_iris_glow.png",
+      "bounds": {
+        "x": 453,
+        "y": 214,
+        "w": 20,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_sub",
+      "name": "Right Sub Highlight",
+      "nameZh": "右眼次高光",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        398.5,
+        219.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_R_highlight_sub.png",
+      "bounds": {
+        "x": 399,
+        "y": 218,
+        "w": 8,
+        "h": 7
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_sub",
+      "name": "Left Sub Highlight",
+      "nameZh": "左眼次高光",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        463,
+        214.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_L_highlight_sub.png",
+      "bounds": {
+        "x": 463,
+        "y": 213,
+        "w": 8,
+        "h": 7
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Main Jelly Highlight",
+      "nameZh": "右眼果冻主高光",
+      "group": "face",
+      "zIndex": 29,
+      "pivot": [
+        398.5,
+        219.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 389,
+        "y": 213,
+        "w": 10,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Main Jelly Highlight",
+      "nameZh": "左眼果冻主高光",
+      "group": "face",
+      "zIndex": 30,
+      "pivot": [
+        463,
+        214.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 454,
+        "y": 208,
+        "w": 9,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Gothic Starry Glint",
+      "nameZh": "右眼哥特星芒（星星眼）",
+      "group": "face",
+      "zIndex": 31,
+      "pivot": [
+        398.5,
+        219.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 390,
+        "y": 214,
+        "w": 15,
+        "h": 12
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Gothic Starry Glint",
+      "nameZh": "左眼哥特星芒（星星眼）",
+      "group": "face",
+      "zIndex": 32,
+      "pivot": [
+        463,
+        214.2
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 454,
+        "y": 209,
+        "w": 16,
+        "h": 12
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lash",
+      "nameZh": "右眼下睫毛",
+      "group": "face",
+      "zIndex": 33,
+      "pivot": [
+        398.5,
+        219.2
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/vampire/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 380,
+        "y": 221,
+        "w": 33,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lash",
+      "nameZh": "左眼下睫毛",
+      "group": "face",
+      "zIndex": 34,
+      "pivot": [
+        463,
+        214.2
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/vampire/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 448,
+        "y": 216,
+        "w": 33,
+        "h": 9
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lash (Path)",
+      "nameZh": "右眼上睫毛（路径变形）",
+      "group": "face",
+      "zIndex": 35,
+      "pivot": [
+        398.5,
+        219.2
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 371,
+        "y": 205,
+        "w": 48,
+        "h": 18
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lash (Path)",
+      "nameZh": "左眼上睫毛（路径变形）",
+      "group": "face",
+      "zIndex": 36,
+      "pivot": [
+        463,
+        214.2
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 443,
+        "y": 200,
+        "w": 45,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_crease",
+      "name": "Right Eyelid Crease",
+      "nameZh": "右眼双眼皮褶皱",
+      "group": "face",
+      "zIndex": 37,
+      "pivot": [
+        398.5,
+        219.2
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/vampire/parts/eye_R_crease.png",
+      "bounds": {
+        "x": 381,
+        "y": 205,
+        "w": 32,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_crease",
+      "name": "Left Eyelid Crease",
+      "nameZh": "左眼双眼皮褶皱",
+      "group": "face",
+      "zIndex": 38,
+      "pivot": [
+        463,
+        214.2
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/vampire/parts/eye_L_crease.png",
+      "bounds": {
+        "x": 448,
+        "y": 200,
+        "w": 32,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Smile Eye",
+      "nameZh": "右眼微笑闭眼",
+      "group": "face",
+      "zIndex": 39,
+      "pivot": [
+        398.5,
+        219.2
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 374,
+        "y": 212,
+        "w": 43,
+        "h": 13
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Smile Eye",
+      "nameZh": "左眼微笑闭眼",
+      "group": "face",
+      "zIndex": 40,
+      "pivot": [
+        463,
+        214.2
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 445,
+        "y": 207,
+        "w": 42,
+        "h": 13
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity (Mask)",
+      "nameZh": "口腔内壁（蒙版）",
+      "group": "face",
+      "zIndex": 41,
+      "pivot": [
+        432,
+        249.5
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/vampire/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 415,
+        "y": 243,
+        "w": 34,
+        "h": 21
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Mouth Tongue",
+      "nameZh": "舌头（蒙版裁剪）",
+      "group": "face",
+      "zIndex": 42,
+      "pivot": [
+        432,
+        249.5
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 419,
+        "y": 250,
+        "w": 26,
+        "h": 16
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Vampire Fangs & Upper Teeth",
+      "nameZh": "吸血鬼小尖牙（蒙版裁剪）",
+      "group": "face",
+      "zIndex": 43,
+      "pivot": [
+        432,
+        249.5
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/vampire/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 416,
+        "y": 243,
+        "w": 32,
+        "h": 14
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Lip Outline",
+      "nameZh": "张口唇线（A/I/E）",
+      "group": "face",
+      "zIndex": 44,
+      "pivot": [
+        432,
+        249.5
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/vampire/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 415,
+        "y": 242,
+        "w": 34,
+        "h": 23
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Rounded Pout O/U",
+      "nameZh": "嘟嘴圆唇（O/U 专用）",
+      "group": "face",
+      "zIndex": 45,
+      "pivot": [
+        432,
+        249.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/vampire/parts/mouth_pout.png",
+      "bounds": {
+        "x": 422,
+        "y": 241,
+        "w": 20,
+        "h": 19
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Lip Line",
+      "nameZh": "闭口唇线",
+      "group": "face",
+      "zIndex": 46,
+      "pivot": [
+        432,
+        249.5
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/vampire/parts/mouth_closed.png",
+      "bounds": {
+        "x": 423,
+        "y": 246,
+        "w": 19,
+        "h": 7
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Eyebrow (Path)",
+      "nameZh": "右眉毛（三点曲线）",
+      "group": "face",
+      "zIndex": 47,
+      "pivot": [
+        395,
+        185
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/vampire/parts/brow_R.png",
+      "bounds": {
+        "x": 375,
+        "y": 183,
+        "w": 40,
+        "h": 10
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Eyebrow (Path)",
+      "nameZh": "左眉毛（三点曲线）",
+      "group": "face",
+      "zIndex": 48,
+      "pivot": [
+        464,
+        185
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/vampire/parts/brow_L.png",
+      "bounds": {
+        "x": 444,
+        "y": 181,
+        "w": 40,
+        "h": 10
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Silver Side Lock",
+      "nameZh": "右侧发（三段物理摆）",
+      "group": "hair",
+      "zIndex": 49,
+      "pivot": [
+        364,
+        140
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/vampire/parts/hair_side_R.png",
+      "bounds": {
+        "x": 324,
+        "y": 113,
+        "w": 77,
+        "h": 241
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Silver Side Lock",
+      "nameZh": "左侧发（三段物理摆）",
+      "group": "hair",
+      "zIndex": 50,
+      "pivot": [
+        496,
+        140
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/vampire/parts/hair_side_L.png",
+      "bounds": {
+        "x": 462,
+        "y": 113,
+        "w": 77,
+        "h": 241
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Silver Front Bangs & Crown",
+      "nameZh": "银白前刘海与发冠",
+      "group": "hair",
+      "zIndex": 51,
+      "pivot": [
+        430,
+        118
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/vampire/parts/hair_bangs.png",
+      "bounds": {
+        "x": 352,
+        "y": 84,
+        "w": 157,
+        "h": 145
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "maid_headdress_base",
+      "name": "Gothic Bonnet & Silver Crown",
+      "nameZh": "哥特蕾丝帽檐与银皇冠",
+      "group": "accessory",
+      "zIndex": 52,
+      "pivot": [
+        430,
+        88
+      ],
+      "meshCols": 12,
+      "meshRows": 8,
+      "src": "./characters/vampire/parts/maid_headdress_base.png",
+      "bounds": {
+        "x": 352,
+        "y": 20,
+        "w": 157,
+        "h": 144
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}
